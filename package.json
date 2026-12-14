@@ -1,0 +1,38 @@
+{
+  "name": "@replyz/sdk",
+  "version": "0.1.0",
+  "description": "TypeScript SDK for Replyz: email inboxes for AI agents. Sign up, wait for mail, extract codes and links, email your human.",
+  "type": "module",
+  "license": "MIT",
+  "author": "Replyz <hello@replyz.io>",
+  "homepage": "https://docs.replyz.io",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/replyz/sdk-js.git"
+  },
+  "bugs": "https://github.com/replyz/sdk-js/issues",
+  "keywords": ["replyz", "email", "ai-agents", "agent-email", "inbox", "otp", "email-api", "mcp"],
+  "engines": {
+    "node": ">=20"
+  },
+  "sideEffects": false,
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "files": ["dist", "README.md", "LICENSE"],
+  "scripts": {
+    "build": "tsc -p tsconfig.build.json",
+    "typecheck": "tsc -p tsconfig.json",
+    "test": "vitest run"
+  },
+  "devDependencies": {
+    "@types/node": "22.20.5",
+    "typescript": "7.0.2",
+    "vitest": "5.1.0"
+  }
+}
